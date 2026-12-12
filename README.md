@@ -23,7 +23,7 @@ Create and activate an environment, then install the package.
 ```bash
 conda create --name pHarmony python=3.9
 conda activate pHarmony
-pip install git+https://github.com/anthony-bishop-tamu/pHarmony.git@main
+pip install git+https://github.com/wand-lab/pHarmony.git@main
 ```
 
 For development from a local checkout:
